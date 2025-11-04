@@ -1,0 +1,331 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/gubli/Bureau/EPFL/ba2/DSD/TP/tp5
+Eadd_sub
+Z0 w1695916373
+Z1 DPx4 ieee 11 numeric_std 0 22 :ASDNFgHXf_ih3J@9F3Ze1
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+Z4 dC:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template
+Z5 8C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/add_sub.vhd
+Z6 FC:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/add_sub.vhd
+l0
+L5
+V207_zj^V^3XmVFBkYPT0^3
+!s100 Ho^oT``GLJUNf<W@=D9Un1
+Z7 OV;C;10.5b;63
+32
+Z8 !s110 1696349294
+!i10b 1
+Z9 !s108 1696349294.000000
+Z10 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/add_sub.vhd|
+Z11 !s107 C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/add_sub.vhd|
+!i113 1
+Z12 o-work work -2002 -explicit
+Z13 tExplicit 1 CvgOpt 0
+Asynth
+R1
+R2
+R3
+DEx4 work 7 add_sub 0 22 207_zj^V^3XmVFBkYPT0^3
+l27
+L16
+VjjSiioMXSXh6lhmAzT`Z30
+!s100 63^lSflicdi>QmVFn2Ba42
+R7
+32
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Ealu
+Z14 w1695640634
+R2
+R3
+R4
+Z15 8C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/ALU.vhd
+Z16 FC:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/ALU.vhd
+l0
+L24
+VLIV0?b]kCZ40<iPbTC=4:2
+!s100 O`l`Xc5c_V9`dzon<W_fQ2
+R7
+32
+R8
+!i10b 1
+R9
+Z17 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/ALU.vhd|
+Z18 !s107 C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/ALU.vhd|
+!i113 1
+R12
+R13
+Abdf_type
+R2
+R3
+Z19 DEx4 work 3 alu 0 22 LIV0?b]kCZ40<iPbTC=4:2
+l91
+L34
+Vn7Jhlm<g3=Igo4gAY0?Z=3
+!s100 ao^@A8=RSg[FW?jY:[EXI0
+R7
+32
+R8
+!i10b 1
+R9
+R17
+R18
+!i113 1
+R12
+R13
+Ecomparator
+Z20 w1696348908
+R1
+R2
+R3
+R4
+Z21 8C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/comparator.vhd
+Z22 FC:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/comparator.vhd
+l0
+L5
+VzG]=b74N8GL:Ic5n_n0M72
+!s100 5AfNgR0jO1GGWhIQhn1To2
+R7
+32
+R8
+!i10b 1
+R9
+Z23 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/comparator.vhd|
+Z24 !s107 C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/comparator.vhd|
+!i113 1
+R12
+R13
+Asynth
+R1
+R2
+R3
+DEx4 work 10 comparator 0 22 zG]=b74N8GL:Ic5n_n0M72
+l20
+L17
+VIP1g<AA^6>e4Iz=]9DSK32
+!s100 M8ndHPJ^7]9Za2k@jo5_92
+R7
+32
+R8
+!i10b 1
+R9
+R23
+R24
+!i113 1
+R12
+R13
+Elogic_unit
+Z25 w1695916351
+R2
+R3
+R4
+Z26 8C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/logic_unit.vhd
+Z27 FC:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/logic_unit.vhd
+l0
+L4
+VfUEL39DQfcR_XLk:Hoe<f3
+!s100 UJioXKUg8XUULGTSe2WE20
+R7
+32
+R8
+!i10b 1
+R9
+Z28 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/logic_unit.vhd|
+Z29 !s107 C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/logic_unit.vhd|
+!i113 1
+R12
+R13
+Asynth
+R2
+R3
+DEx4 work 10 logic_unit 0 22 fUEL39DQfcR_XLk:Hoe<f3
+l16
+L13
+VR]f9B0[nzE3b=bCJJ^=Y_3
+!s100 V;6`d==4SkoA6:jRZbiVm1
+R7
+32
+R8
+!i10b 1
+R9
+R28
+R29
+!i113 1
+R12
+R13
+Emultiplexer
+Z30 w1695990500
+R2
+R3
+R4
+Z31 8C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/multiplexer.vhd
+Z32 FC:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/multiplexer.vhd
+l0
+L4
+V4iH6`nZgBAHVia??bJk>G2
+!s100 UDM^5ga=kb9Z[=K^]bghV0
+R7
+32
+Z33 !s110 1696349295
+!i10b 1
+R9
+Z34 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/multiplexer.vhd|
+Z35 !s107 C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/multiplexer.vhd|
+!i113 1
+R12
+R13
+Asynth
+R2
+R3
+DEx4 work 11 multiplexer 0 22 4iH6`nZgBAHVia??bJk>G2
+l18
+L15
+VH8fNPV_DlX=Uzo=15l9Ga3
+!s100 _FgQXYIeLo5fOgEO2m9473
+R7
+32
+R33
+!i10b 1
+R9
+R34
+R35
+!i113 1
+R12
+R13
+Eshift_unit
+Z36 w1695994161
+R1
+R2
+R3
+R4
+Z37 8C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/shift_unit.vhd
+Z38 FC:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/shift_unit.vhd
+l0
+L5
+VoYz=ZP:Rg2U9Eb=ZGo>940
+!s100 C4@E7NN0:UB89P^MW405S0
+R7
+32
+R33
+!i10b 1
+Z39 !s108 1696349295.000000
+Z40 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/shift_unit.vhd|
+Z41 !s107 C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/vhdl/shift_unit.vhd|
+!i113 1
+R12
+R13
+Asynth
+R1
+R2
+R3
+Z42 DEx4 work 10 shift_unit 0 22 oYz=ZP:Rg2U9Eb=ZGo>940
+l18
+L14
+Z43 VYgmm`9BeITOdTD=3b1H^=1
+Z44 !s100 X>6=aP=TB`>m^15@API^D2
+R7
+32
+R33
+!i10b 1
+R39
+R40
+R41
+!i113 1
+R12
+R13
+Etb_alu
+Z45 w1696340213
+R1
+R2
+R3
+R4
+Z46 8C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/testbench/tb_ALU.vhd
+Z47 FC:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/testbench/tb_ALU.vhd
+l0
+L5
+VPC4a2j0Z@h07SO>N@?M3X3
+!s100 h4gR^9UUSFUJBW2hl@TTO2
+R7
+32
+Z48 !s110 1696349293
+!i10b 1
+Z49 !s108 1696349293.000000
+Z50 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/testbench/tb_ALU.vhd|
+Z51 !s107 C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/testbench/tb_ALU.vhd|
+!i113 1
+R12
+R13
+Abench
+R19
+R1
+R2
+R3
+DEx4 work 6 tb_alu 0 22 PC4a2j0Z@h07SO>N@?M3X3
+l21
+L8
+VIo@kV?45:ogQYdNDbZ4MN1
+!s100 G<NW@jIeCOZ1@I;JWEFzd3
+R7
+32
+R48
+!i10b 1
+R49
+R50
+R51
+!i113 1
+R12
+R13
+Etb_logic_unit
+Z52 w1696340917
+R2
+R3
+R4
+Z53 8C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/testbench/tb_logic_unit.vhd
+Z54 FC:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/testbench/tb_logic_unit.vhd
+l0
+L4
+V56]=9U8E_0^hnOWE8_kak0
+!s100 I0S6Z^F^OTJKf4O?Ic>222
+R7
+32
+R48
+!i10b 1
+R49
+Z55 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/testbench/tb_logic_unit.vhd|
+Z56 !s107 C:/Users/gubli/Bureau/EPFL/ba3/comparch/labs/ALU/template/testbench/tb_logic_unit.vhd|
+!i113 1
+R12
+R13
+Atestbench
+R2
+R3
+DEx4 work 13 tb_logic_unit 0 22 56]=9U8E_0^hnOWE8_kak0
+l21
+L7
+V`0kk7YXj[@0WISfGCa[BH3
+!s100 Tk@k:O5YobmggeTA;0C:?1
+R7
+32
+R48
+!i10b 1
+R49
+R55
+R56
+!i113 1
+R12
+R13

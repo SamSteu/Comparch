@@ -1,0 +1,164 @@
+C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ALU.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ALU.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity ALU
+-- Compiling architecture bdf_type of ALU
+
+} {} {}} C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ROM.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ROM.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity ROM
+-- Compiling architecture synth of ROM
+
+} {} {}} C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/control_registers_tb.vhd {2 {vcom -work work -2002 -explicit -stats=none C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/control_registers_tb.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_textio
+-- Loading package NUMERIC_STD
+-- Loading package check_functions
+-- Compiling entity control_registers_tb
+-- Compiling architecture testbench of control_registers_tb
+** Warning: C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/control_registers_tb.vhd(60): (vcom-1194) FILE declaration was written using VHDL 1987 syntax.
+** Warning: C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/control_registers_tb.vhd(62): (vcom-1194) FILE declaration was written using VHDL 1987 syntax.
+
+} {} {}} C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/buttons.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/buttons.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity ButToNs
+-- Compiling architecture id_S_10643f3b_2FC543eB_e of BUTtOns
+
+} {} {}} C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/FPGA4U.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/FPGA4U.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity FPGA4U
+-- Compiling architecture bdf_type of FPGA4U
+
+} {} {}} C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/check_functions.vhd {2 {vcom -work work -2002 -explicit -stats=none C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/check_functions.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Loading package std_logic_textio
+-- Compiling package check_functions
+-- Compiling package body check_functions
+-- Loading package check_functions
+** Warning: C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/check_functions.vhd(35): (vcom-1194) FILE declaration was written using VHDL 1987 syntax.
+** Warning: C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/check_functions.vhd(47): (vcom-1283) Cannot reference file "text_report" inside pure function "fcheck".
+** Warning: C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/check_functions.vhd(53): (vcom-1283) Cannot reference file "text_report" inside pure function "fcheck".
+** Warning: C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/check_functions.vhd(55): (vcom-1283) Cannot reference file "text_report" inside pure function "fcheck".
+** Warning: C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/check_functions.vhd(56): (vcom-1283) Cannot reference file "text_report" inside pure function "fcheck".
+** Warning: C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/check_functions.vhd(71): (vcom-1194) FILE declaration was written using VHDL 1987 syntax.
+** Warning: C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/check_functions.vhd(83): (vcom-1283) Cannot reference file "text_report" inside pure function "fcheck".
+** Warning: C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/check_functions.vhd(89): (vcom-1283) Cannot reference file "text_report" inside pure function "fcheck".
+** Warning: C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/check_functions.vhd(91): (vcom-1283) Cannot reference file "text_report" inside pure function "fcheck".
+** Warning: C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/check_functions.vhd(92): (vcom-1283) Cannot reference file "text_report" inside pure function "fcheck".
+
+} {} {}} C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/CPU.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/CPU.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity CPU
+-- Compiling architecture bdf_type of CPU
+
+} {} {}} C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/RAM.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/RAM.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity RAM
+-- Compiling architecture synth of RAM
+
+} {} {}} C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/PC_tb.vhd {2 {vcom -work work -2002 -explicit -stats=none C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/PC_tb.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_textio
+-- Loading package NUMERIC_STD
+-- Loading package check_functions
+-- Compiling entity PC_tb
+-- Compiling architecture testbench of PC_tb
+** Warning: C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/PC_tb.vhd(61): (vcom-1194) FILE declaration was written using VHDL 1987 syntax.
+** Warning: C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/PC_tb.vhd(62): (vcom-1194) FILE declaration was written using VHDL 1987 syntax.
+
+} {} {}} C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/PC.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/PC.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity PC
+-- Compiling architecture synth of PC
+
+} {} {}} C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/uart.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/uart.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity uarT
+-- Compiling architecture Id_s_10643F3B_2fC543eB_E of UarT
+
+} {} {}} C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ROM_obfuscated.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ROM_obfuscated.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity iD_S_b88a693_7e3412F0_e
+-- Compiling architecture id_s_455b727d_1f58D85f_e of id_s_B88a693_7E3412f0_E
+
+} {} {}} C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/rgb_led96.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/rgb_led96.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling package pack
+-- Compiling package body pack
+-- Loading package pack
+-- Loading package pack
+-- Compiling entity rgb_led96
+-- Compiling architecture arch of rgb_led96
+
+} {} {}} C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/RAM_obfuscated.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/RAM_obfuscated.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity ID_S_B88a4C5_7E3415Ff_e
+-- Compiling architecture ID_s_10643F3B_2fc543eB_E of iD_s_B88A4C5_7e3415fF_E
+
+} {} {}} C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/LEDs.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/LEDs.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity LEDs
+-- Compiling architecture synth of LEDs
+
+} {} {}} C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ROM_Block.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ROM_Block.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity ROM_Block
+-- Compiling architecture SYN of rom_block
+
+} {} {}}

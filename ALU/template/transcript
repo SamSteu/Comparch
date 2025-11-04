@@ -1,0 +1,201 @@
+# Compile of tb_ALU.vhd was successful.
+# Compile of tb_logic_unit.vhd was successful.
+# Compile of add_sub.vhd was successful.
+# Compile of ALU.vhd was successful.
+# Compile of comparator.vhd was successful.
+# Compile of logic_unit.vhd was successful.
+# Compile of multiplexer.vhd was successful.
+# Compile of shift_unit.vhd was successful.
+# 8 compiles, 0 failed with no errors.
+# Compile of tb_ALU.vhd was successful.
+# Compile of tb_logic_unit.vhd was successful.
+# Compile of add_sub.vhd was successful.
+# Compile of ALU.vhd was successful.
+# Compile of comparator.vhd was successful.
+# Compile of logic_unit.vhd was successful.
+# Compile of multiplexer.vhd was successful.
+# Compile of shift_unit.vhd was successful.
+# 8 compiles, 0 failed with no errors.
+# Compile of tb_ALU.vhd was successful.
+# Compile of tb_logic_unit.vhd was successful.
+# Compile of add_sub.vhd was successful.
+# Compile of ALU.vhd was successful.
+# Compile of comparator.vhd was successful.
+# Compile of logic_unit.vhd was successful.
+# Compile of multiplexer.vhd was successful.
+# Compile of shift_unit.vhd was successful.
+# 8 compiles, 0 failed with no errors.
+vsim -gui work.tb_alu
+# vsim -gui work.tb_alu 
+# Start time: 14:49:59 on Oct 03,2023
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.tb_alu(bench)
+# Loading work.alu(bdf_type)
+# Loading work.add_sub(fast)
+# Loading work.comparator(fast)
+# Loading work.logic_unit(fast)
+# Loading work.multiplexer(fast)
+# Loading work.shift_unit(fast)
+add wave sim:/tb_alu/*
+run -all
+# ** Note: = Add/Sub test ===============================================================
+#    Time: 40 ns  Iteration: 0  Instance: /tb_alu
+# ** Note: = Comparator test ============================================================
+#    Time: 327720 ns  Iteration: 0  Instance: /tb_alu
+# ** Error: Incorrect Behavior
+#    Time: 518480 ns  Iteration: 0  Instance: /tb_alu
+quit -sim
+# End time: 14:51:08 on Oct 03,2023, Elapsed time: 0:01:09
+# Errors: 1, Warnings: 0
+vsim -gui work.tb_logic_unit
+# vsim -gui work.tb_logic_unit 
+# Start time: 14:51:21 on Oct 03,2023
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.tb_logic_unit(testbench)
+# Loading work.logic_unit(fast)
+add wave sim:/tb_logic_unit/*
+run -all
+# A time value could not be extracted from the current line
+# A time value could not be extracted from the current line
+# A time value could not be extracted from the current line
+quit -sim
+# End time: 14:52:59 on Oct 03,2023, Elapsed time: 0:01:38
+# Errors: 0, Warnings: 0
+vsim -gui work.tb_alu
+# vsim -gui work.tb_alu 
+# Start time: 14:53:17 on Oct 03,2023
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.tb_alu(bench)
+# Loading work.alu(bdf_type)
+# Loading work.add_sub(fast)
+# Loading work.comparator(fast)
+# Loading work.logic_unit(fast)
+# Loading work.multiplexer(fast)
+# Loading work.shift_unit(fast)
+add wave sim:/tb_alu/*
+run -all
+# ** Note: = Add/Sub test ===============================================================
+#    Time: 40 ns  Iteration: 0  Instance: /tb_alu
+# ** Note: = Comparator test ============================================================
+#    Time: 327720 ns  Iteration: 0  Instance: /tb_alu
+# ** Error: Incorrect Behavior
+#    Time: 518480 ns  Iteration: 0  Instance: /tb_alu
+# Compile of tb_ALU.vhd was successful.
+# Compile of tb_logic_unit.vhd was successful.
+# Compile of add_sub.vhd was successful.
+# Compile of ALU.vhd was successful.
+# Compile of comparator.vhd failed with 17 errors.
+# Compile of logic_unit.vhd was successful.
+# Compile of multiplexer.vhd was successful.
+# Compile of shift_unit.vhd was successful.
+# 8 compiles, 1 failed with 17 errors.
+# Compile of tb_ALU.vhd was successful.
+# Compile of tb_logic_unit.vhd was successful.
+# Compile of add_sub.vhd was successful.
+# Compile of ALU.vhd was successful.
+# Compile of comparator.vhd failed with 17 errors.
+# Compile of logic_unit.vhd was successful.
+# Compile of multiplexer.vhd was successful.
+# Compile of shift_unit.vhd was successful.
+# 8 compiles, 1 failed with 17 errors.
+# Compile of tb_ALU.vhd was successful.
+# Compile of tb_logic_unit.vhd was successful.
+# Compile of add_sub.vhd was successful.
+# Compile of ALU.vhd was successful.
+# Compile of comparator.vhd failed with 7 errors.
+# Compile of logic_unit.vhd was successful.
+# Compile of multiplexer.vhd was successful.
+# Compile of shift_unit.vhd was successful.
+# 8 compiles, 1 failed with 7 errors.
+# Compile of tb_ALU.vhd was successful.
+# Compile of tb_logic_unit.vhd was successful.
+# Compile of add_sub.vhd was successful.
+# Compile of ALU.vhd was successful.
+# Compile of comparator.vhd was successful.
+# Compile of logic_unit.vhd was successful.
+# Compile of multiplexer.vhd was successful.
+# Compile of shift_unit.vhd was successful.
+# 8 compiles, 0 failed with no errors.
+quit -sim
+# End time: 16:48:48 on Oct 03,2023, Elapsed time: 1:55:31
+# Errors: 1, Warnings: 0
+# Compile of tb_ALU.vhd was successful.
+# Compile of tb_logic_unit.vhd was successful.
+# Compile of add_sub.vhd was successful.
+# Compile of ALU.vhd was successful.
+# Compile of comparator.vhd failed with 2 errors.
+# Compile of logic_unit.vhd was successful.
+# Compile of multiplexer.vhd was successful.
+# Compile of shift_unit.vhd was successful.
+# 8 compiles, 1 failed with 2 errors.
+# Compile of tb_ALU.vhd was successful.
+# Compile of tb_logic_unit.vhd was successful.
+# Compile of add_sub.vhd was successful.
+# Compile of ALU.vhd was successful.
+# Compile of comparator.vhd was successful.
+# Compile of logic_unit.vhd was successful.
+# Compile of multiplexer.vhd was successful.
+# Compile of shift_unit.vhd was successful.
+# 8 compiles, 0 failed with no errors.
+vsim -t ps comparator
+# vsim -t ps comparator 
+# Start time: 18:09:07 on Oct 03,2023
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.comparator(fast)
+add wave *
+force a 0
+# ** Error (suppressible): (vsim-4008) Object 'a' not found.
+# 
+vsim -t ps ALU
+# End time: 18:11:17 on Oct 03,2023, Elapsed time: 0:02:10
+# Errors: 1, Warnings: 0
+# vsim -t ps ALU 
+# Start time: 18:11:17 on Oct 03,2023
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.alu(bdf_type)
+# Loading ieee.numeric_std(body)
+# Loading work.add_sub(fast)
+# Loading work.comparator(fast)
+# Loading work.logic_unit(fast)
+# Loading work.multiplexer(fast)
+# Loading work.shift_unit(fast)
+add wave *
+force a 0
+# Value length (1) does not equal array index length (32).
+# 
+# ** Error: (vsim-4011) Invalid force value: 0.
+# 
+force a 00000000000000000000000000000000
+force b 00000000000000000000000000000001
+force op 011110
+run 100
+vsim -t ps ALU
+# End time: 12:45:07 on Oct 04,2023, Elapsed time: 18:33:50
+# Errors: 1, Warnings: 0
+# vsim -t ps ALU 
+# Start time: 12:45:07 on Oct 04,2023
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.alu(bdf_type)
+# Loading ieee.numeric_std(body)
+# Loading work.add_sub(fast)
+# Loading work.comparator(fast)
+# Loading work.logic_unit(fast)
+# Loading work.multiplexer(fast)
+# Loading work.shift_unit(fast)
+# End time: 22:50:52 on Oct 05,2023, Elapsed time: 34:05:45
+# Errors: 0, Warnings: 0

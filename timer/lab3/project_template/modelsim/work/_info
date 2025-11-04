@@ -1,0 +1,749 @@
+m255
+K4
+z0
+13
+cModel Technology
+Ealu
+Z0 w1701696216
+Z1 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z2 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+Z3 dC:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/modelsim
+Z4 8C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ALU.vhd
+Z5 FC:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ALU.vhd
+l0
+L24
+VLIV0?b]kCZ40<iPbTC=4:2
+!s100 O`l`Xc5c_V9`dzon<W_fQ2
+Z6 OV;C;10.5b;63
+32
+Z7 !s110 1702300058
+!i10b 1
+Z8 !s108 1702300058.000000
+Z9 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ALU.vhd|
+Z10 !s107 C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ALU.vhd|
+!i113 1
+Z11 o-work work -2002 -explicit
+Z12 tExplicit 1 CvgOpt 0
+Abdf_type
+R1
+R2
+DEx4 work 3 alu 0 22 LIV0?b]kCZ40<iPbTC=4:2
+l91
+L34
+Vn7Jhlm<g3=Igo4gAY0?Z=3
+!s100 ao^@A8=RSg[FW?jY:[EXI0
+R6
+32
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Ebuttons
+R0
+Z13 DPx4 ieee 11 numeric_std 0 22 :ASDNFgHXf_ih3J@9F3Ze1
+R1
+R2
+R3
+Z14 8C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/buttons.vhd
+Z15 FC:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/buttons.vhd
+l0
+L1
+V^HZPD@;_zZn^hzRnQQhW:3
+!s100 I:9`TfzcDY1Hja^zdTgWY2
+R6
+32
+R7
+!i10b 1
+R8
+Z16 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/buttons.vhd|
+Z17 !s107 C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/buttons.vhd|
+!i113 1
+R11
+R12
+Aid_s_10643f3b_2fc543eb_e
+R13
+R1
+R2
+DEx4 work 7 buttons 0 22 ^HZPD@;_zZn^hzRnQQhW:3
+l9
+L5
+V`[7>L1h:YkMELcWR=:hSn2
+!s100 omWHUBTR93M@B1?EY]l_H2
+R6
+32
+R7
+!i10b 1
+R8
+R16
+R17
+!i113 1
+R11
+R12
+Pcheck_functions
+Z18 DPx4 ieee 16 std_logic_textio 0 22 V5TSK`;aJKC<l]CEg1>mz1
+R13
+R1
+R2
+Z19 w1701696215
+R3
+Z20 8C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/check_functions.vhd
+Z21 FC:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/check_functions.vhd
+l0
+L7
+Vh]ZG9780bC9_kSo:Sg6d]2
+!s100 8zcQiTefUA3:zm26RbVjX3
+R6
+32
+b1
+R7
+!i10b 1
+R8
+Z22 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/check_functions.vhd|
+Z23 !s107 C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/check_functions.vhd|
+!i113 1
+R11
+R12
+Bbody
+Z24 DPx4 work 15 check_functions 0 22 h]ZG9780bC9_kSo:Sg6d]2
+R18
+R13
+R1
+R2
+l0
+L26
+Vi52<InfUZmgcHz1;]N@NN0
+!s100 zW6H4jeez0kBE=k2gFA@02
+R6
+32
+R7
+!i10b 1
+R8
+R22
+R23
+!i113 1
+R11
+R12
+Econtrol_registers
+Z25 w1702300040
+R13
+R1
+R2
+R3
+Z26 8C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/control_registers.vhd
+Z27 FC:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/control_registers.vhd
+l0
+L5
+V]2iP2oCN>2RR>gn9T9McZ1
+!s100 LRK6:<0X3]:=Ld3f5h?1Z3
+R6
+32
+R7
+!i10b 1
+R8
+Z28 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/control_registers.vhd|
+Z29 !s107 C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/control_registers.vhd|
+!i113 1
+R11
+R12
+Asynth
+R13
+R1
+R2
+DEx4 work 17 control_registers 0 22 ]2iP2oCN>2RR>gn9T9McZ1
+l25
+L21
+VB3FZ=XSF]KMOLLI2[9k4z1
+!s100 dcQXGNJdQB?m47lE_CzAB3
+R6
+32
+R7
+!i10b 1
+R8
+R28
+R29
+!i113 1
+R11
+R12
+Econtrol_registers_tb
+R19
+R13
+R24
+R18
+R1
+R2
+R3
+Z30 8C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/control_registers_tb.vhd
+Z31 FC:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/control_registers_tb.vhd
+l0
+L8
+Vk9:<?iJO<Jgmg@C@ib@nB3
+!s100 Bmf6<32H1W;44XQoozS3[0
+R6
+32
+R7
+!i10b 1
+R8
+Z32 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/control_registers_tb.vhd|
+Z33 !s107 C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/control_registers_tb.vhd|
+!i113 1
+R11
+R12
+Atestbench
+R13
+R24
+R18
+R1
+R2
+DEx4 work 20 control_registers_tb 0 22 k9:<?iJO<Jgmg@C@ib@nB3
+l44
+L11
+VH1n^0Xj68Gi;PaJh@k?ji2
+!s100 U7JiZ9X`Hg9<4j7?]9z^B0
+R6
+32
+R7
+!i10b 1
+R8
+R32
+R33
+!i113 1
+R11
+R12
+Ecpu
+R0
+R1
+R2
+R3
+Z34 8C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/CPU.vhd
+Z35 FC:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/CPU.vhd
+l0
+L25
+VV`i>l1_2JljRX:IGQPE``1
+!s100 nA4R=[XVeMOBfd]<2X?oF3
+R6
+32
+Z36 !s110 1702300059
+!i10b 1
+Z37 !s108 1702300059.000000
+Z38 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/CPU.vhd|
+Z39 !s107 C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/CPU.vhd|
+!i113 1
+R11
+R12
+Abdf_type
+R1
+R2
+DEx4 work 3 cpu 0 22 V`i>l1_2JljRX:IGQPE``1
+l200
+L39
+Vdj=?1X_]QYD21BPcBKzl30
+!s100 ehPdUziQ3_cBiYXmFO57;0
+R6
+32
+R36
+!i10b 1
+R37
+R38
+R39
+!i113 1
+R11
+R12
+Efpga4u
+R0
+R1
+R2
+R3
+Z40 8C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/FPGA4U.vhd
+Z41 FC:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/FPGA4U.vhd
+l0
+L25
+VANc>E0j;4V2B3Y;WE4J_32
+!s100 2Oj5Yil`Ym0<;@MRZG_RJ2
+R6
+32
+R36
+!i10b 1
+R37
+Z42 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/FPGA4U.vhd|
+Z43 !s107 C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/FPGA4U.vhd|
+!i113 1
+R11
+R12
+Abdf_type
+R1
+R2
+DEx4 work 6 fpga4u 0 22 ANc>E0j;4V2B3Y;WE4J_32
+l157
+L39
+VGQ=zlEJX3<bQSoVTiJ9h60
+!s100 LfbTYaB0CzRegT>zfh9An1
+R6
+32
+R36
+!i10b 1
+R37
+R42
+R43
+!i113 1
+R11
+R12
+Eid_s_b88a4c5_7e3415ff_e
+R0
+R13
+R1
+R2
+R3
+Z44 8C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/RAM_obfuscated.vhd
+Z45 FC:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/RAM_obfuscated.vhd
+l0
+L1
+V<<ol<3IjZ_If8>9V3X9W60
+!s100 BJjRFDcSAzSbTbJW<XK[z3
+R6
+32
+R36
+!i10b 1
+R37
+Z46 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/RAM_obfuscated.vhd|
+Z47 !s107 C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/RAM_obfuscated.vhd|
+!i113 1
+R11
+R12
+Aid_s_10643f3b_2fc543eb_e
+R13
+R1
+R2
+DEx4 work 23 id_s_b88a4c5_7e3415ff_e 0 22 <<ol<3IjZ_If8>9V3X9W60
+l1
+L1
+VdLZafcWk6gYn;e2`kamFh0
+!s100 :RQ>?aNZXPB3C7QYMb<n?3
+R6
+32
+R36
+!i10b 1
+R37
+R46
+R47
+!i113 1
+R11
+R12
+Eid_s_b88a693_7e3412f0_e
+R0
+R1
+R2
+R3
+Z48 8C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ROM_obfuscated.vhd
+Z49 FC:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ROM_obfuscated.vhd
+l0
+L1
+VLiak:ZZ_lanjG6YFODWGP1
+!s100 0QeQG35^_CdH`jNOY6k0_2
+R6
+32
+Z50 !s110 1702300060
+!i10b 1
+R37
+Z51 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ROM_obfuscated.vhd|
+Z52 !s107 C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ROM_obfuscated.vhd|
+!i113 1
+R11
+R12
+Aid_s_455b727d_1f58d85f_e
+R1
+R2
+Z53 DEx4 work 23 id_s_b88a693_7e3412f0_e 0 22 Liak:ZZ_lanjG6YFODWGP1
+l1
+L1
+Z54 VA6=CMocIHDamR4T4?>n5n0
+Z55 !s100 Xl`:?eYoSjWMaY:k`@:O93
+R6
+32
+R50
+!i10b 1
+R37
+R51
+R52
+!i113 1
+R11
+R12
+Eleds
+R0
+R13
+R1
+R2
+R3
+Z56 8C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/LEDs.vhd
+Z57 FC:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/LEDs.vhd
+l0
+L5
+V82^IRfHNag^>;Yc>Z[nm>3
+!s100 LBhnQz<diU;5h1EbFfFEW1
+R6
+32
+R36
+!i10b 1
+R37
+Z58 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/LEDs.vhd|
+Z59 !s107 C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/LEDs.vhd|
+!i113 1
+R11
+R12
+Asynth
+R13
+R1
+R2
+DEx4 work 4 leds 0 22 82^IRfHNag^>;Yc>Z[nm>3
+l34
+L22
+Vj;cD^kSPz:JHjlD@L]j;81
+!s100 ^Eb^?kG1CKeS`DJCfdSl82
+R6
+32
+R36
+!i10b 1
+R37
+R58
+R59
+!i113 1
+R11
+R12
+Ppack
+Z60 DPx4 ieee 18 std_logic_unsigned 0 22 ;eZjO2D4ZDz<]0>8AL<ne1
+Z61 DPx4 ieee 15 std_logic_arith 0 22 [G314=:2zXJ`VORJe1J@Z1
+R1
+R2
+Z62 w1701696217
+R3
+Z63 8C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/rgb_led96.vhd
+Z64 FC:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/rgb_led96.vhd
+l0
+L12
+VSgkf7C>zV<_V6E^@jUKD^3
+!s100 FB]U9M?hE8E5iehJ9[AWh3
+R6
+32
+b1
+R36
+!i10b 1
+R37
+Z65 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/rgb_led96.vhd|
+Z66 !s107 C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/rgb_led96.vhd|
+!i113 1
+R11
+R12
+Bbody
+Z67 DPx4 work 4 pack 0 22 Sgkf7C>zV<_V6E^@jUKD^3
+R60
+R61
+R1
+R2
+l0
+L17
+VQ[i6CQaWYOi37nk]<RCBH3
+!s100 8]CiCz8GM]b_8`cfK=T:`2
+R6
+32
+R36
+!i10b 1
+R37
+R65
+R66
+!i113 1
+R11
+R12
+Epc
+Z68 w1701780327
+R13
+R1
+R2
+R3
+Z69 8C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/PC.vhd
+Z70 FC:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/PC.vhd
+l0
+L5
+VAMY^=d]nANXTX1BmUJjFL1
+!s100 aRR;;M:J>1^z@<8gXEOkG2
+R6
+32
+R36
+!i10b 1
+R37
+Z71 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/PC.vhd|
+Z72 !s107 C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/PC.vhd|
+!i113 1
+R11
+R12
+Asynth
+R13
+R1
+R2
+DEx4 work 2 pc 0 22 AMY^=d]nANXTX1BmUJjFL1
+l23
+L19
+V>kz1WJOd[heWX7LfZgKFI2
+!s100 RT8<:WCi9o1nRWNn`hJ6e2
+R6
+32
+R36
+!i10b 1
+R37
+R71
+R72
+!i113 1
+R11
+R12
+Epc_tb
+Z73 w1701699573
+R13
+R24
+R18
+R1
+R2
+R3
+Z74 8C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/PC_tb.vhd
+Z75 FC:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/PC_tb.vhd
+l0
+L8
+V0^=PES`^D8hi_F2GD@_@_1
+!s100 Jmimk;EW3XNHP2mI:E3VT1
+R6
+32
+R7
+!i10b 1
+R8
+Z76 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/PC_tb.vhd|
+Z77 !s107 C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/testbench/PC_tb.vhd|
+!i113 1
+R11
+R12
+Atestbench
+R13
+R24
+R18
+R1
+R2
+DEx4 work 5 pc_tb 0 22 0^=PES`^D8hi_F2GD@_@_1
+l44
+L11
+VM@mQazcCQQJdIlJGleT=_1
+!s100 BJ4iD@L<mcA9zmjT6`16K2
+R6
+32
+R7
+!i10b 1
+R8
+R76
+R77
+!i113 1
+R11
+R12
+Eram
+R0
+R13
+R1
+R2
+R3
+Z78 8C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/RAM.vhd
+Z79 FC:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/RAM.vhd
+l0
+L1
+Vl@IV2G;SG]1R5]d?<9^o12
+!s100 z<bQc]d>PgTzJ9l80Gcng0
+R6
+32
+R36
+!i10b 1
+R37
+Z80 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/RAM.vhd|
+Z81 !s107 C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/RAM.vhd|
+!i113 1
+R11
+R12
+Asynth
+R13
+R1
+R2
+DEx4 work 3 ram 0 22 l@IV2G;SG]1R5]d?<9^o12
+l1
+L1
+VV<YKmfIEZ0laGVQ<CUTz:0
+!s100 0>MaR?B4HG_d2K0^cl9zY3
+R6
+32
+R36
+!i10b 1
+R37
+R80
+R81
+!i113 1
+R11
+R12
+Ergb_led96
+R62
+R67
+R61
+R60
+R1
+R2
+R3
+R63
+R64
+l0
+L46
+VDn00^;b6BmV8c[7[]6<CU2
+!s100 X:YKB@hW0<LC:6C595LeJ0
+R6
+32
+R36
+!i10b 1
+R37
+R65
+R66
+!i113 1
+R11
+R12
+Aarch
+R67
+R61
+R60
+R1
+R2
+DEx4 work 9 rgb_led96 0 22 Dn00^;b6BmV8c[7[]6<CU2
+l144
+L80
+VVMLEXCQSI_@JdCBGa]SIz1
+!s100 g<aGZ1bIK0AWZCQOUK`ba3
+R6
+32
+R36
+!i10b 1
+R37
+R65
+R66
+!i113 1
+R11
+R12
+Erom
+R0
+R1
+R2
+R3
+Z82 8C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ROM.vhd
+Z83 FC:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ROM.vhd
+l0
+L1
+V]B=a]2X?7KRDLo9R5e[Od2
+!s100 GFiPM@GG8T0;KLQaMA>kU3
+R6
+32
+R36
+!i10b 1
+R37
+Z84 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ROM.vhd|
+Z85 !s107 C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ROM.vhd|
+!i113 1
+R11
+R12
+Asynth
+R1
+R2
+DEx4 work 3 rom 0 22 ]B=a]2X?7KRDLo9R5e[Od2
+l1
+L1
+V>ZnlkSb=D4T5AFDVEBCdM0
+!s100 VQY89R2hdP8hcXj910[1>1
+R6
+32
+R36
+!i10b 1
+R37
+R84
+R85
+!i113 1
+R11
+R12
+Erom_block
+R0
+R1
+R2
+R3
+Z86 8C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ROM_Block.vhd
+Z87 FC:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ROM_Block.vhd
+l0
+L42
+VCf[gZ]hQBZigaT1P:e9O01
+!s100 Fb1^C3b1G3KcM]0dFoPHV2
+R6
+32
+R36
+!i10b 1
+R37
+Z88 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ROM_Block.vhd|
+Z89 !s107 C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/ROM_Block.vhd|
+!i113 1
+R11
+R12
+Asyn
+R1
+R2
+DEx4 work 9 rom_block 0 22 Cf[gZ]hQBZigaT1P:e9O01
+l82
+L52
+VZKBR7P0EaE;PJMf_Ho4411
+!s100 2O9W8o5<`cI7Pb0TBCEoL0
+R6
+32
+R36
+!i10b 1
+R37
+R88
+R89
+!i113 1
+R11
+R12
+Euart
+R62
+R13
+R1
+R2
+R3
+Z90 8C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/uart.vhd
+Z91 FC:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/uart.vhd
+l0
+L1
+Vk3G_nOgcL86>=o]BTWC_f0
+!s100 XFb2O29[IZ6b@?e^CH<Y@2
+R6
+32
+R7
+!i10b 1
+R8
+Z92 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/uart.vhd|
+Z93 !s107 C:/Users/gubli/Desktop/EPFL/ba3/comparch/labs/timer/lab3/project_template/vhdl/uart.vhd|
+!i113 1
+R11
+R12
+Aid_s_10643f3b_2fc543eb_e
+R13
+R1
+R2
+DEx4 work 4 uart 0 22 k3G_nOgcL86>=o]BTWC_f0
+l21
+L5
+VUi1G5<JUnaSN>NQjI73aX2
+!s100 dBoi?o?fMBGcc1C4_5A:E1
+R6
+32
+R7
+!i10b 1
+R8
+R92
+R93
+!i113 1
+R11
+R12
